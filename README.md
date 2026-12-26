@@ -1,8 +1,9 @@
-# Pixel Gemini-chan
+# Pixel Gemini-chan Theme
 
 An animated 64×64 pixel-art **Gemini-chan** dark UI theme plugin for [Google Antigravity](https://antigravity.google/).
 
 The theme pairs a deep indigo/lavender color palette with an animated pixel-art Gemini-chan wallpaper that automatically switches between **Walk** (while the agent is working) and **Idle** (when stopped) via plugin hooks.
+<img width="1089" height="1025" alt="image" src="https://github.com/user-attachments/assets/69f6d745-a057-48fa-b6c7-18153dbd1ef8" />
 
 ## Contents
 
