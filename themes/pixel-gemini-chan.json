@@ -1,0 +1,53 @@
+{
+  "id": "pixel-gemini-chan",
+  "label": "Pixel Gemini-chan",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0f1a",
+    "foreground": "#ebeefb",
+    "primary": "#a78bfa",
+    "primaryForeground": "#0b0d17",
+    "codeForeground": "#93c5fd",
+    "sidebar": "#090a12",
+    "card": "#141728",
+    "homeGlow": "#a78bfa28",
+    "border": "#a78bfa26",
+    "cardBorder": "#a78bfa33",
+    "link": "#93c5fd",
+    "success": "#4ade80",
+    "warning": "#fbbf24",
+    "error": "#fb7185"
+  },
+  "syntax": {
+    "comment": "#7c84a6",
+    "punctuation": "#9aa5ce",
+    "property": "#93c5fd",
+    "deleted": "#fb7185",
+    "inserted": "#4ade80",
+    "tag": "#f472b6",
+    "constant": "#f9a8d4",
+    "number": "#fdba74",
+    "string": "#86efac",
+    "attrName": "#93c5fd",
+    "builtin": "#c4b5fd",
+    "operator": "#7dd3fc",
+    "variable": "#e2e8f0",
+    "attrValue": "#a5f3fc",
+    "keyword": "#c084fc",
+    "function": "#60a5fa",
+    "className": "#fbcfe8",
+    "regex": "#fde68a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-chan.svg",
+      "rendering": "pixelated",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/gemini-chan.svg",
+      "rendering": "pixelated",
+      "opacity": 0.3
+    }
+  }
+}

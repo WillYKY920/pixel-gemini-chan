@@ -1,0 +1,18 @@
+{
+  "pixel-ai-chan-state": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node C:/Users/ykywi/.gemini/config/plugins/pixel-ai-chan/set-state.mjs walk",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node C:/Users/ykywi/.gemini/config/plugins/pixel-ai-chan/set-state.mjs idle",
+        "timeout": 5
+      }
+    ]
+  }
+}
